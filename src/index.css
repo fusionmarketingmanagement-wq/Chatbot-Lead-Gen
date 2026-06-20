@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc; /* slate-50 equivalent */
+  color: #0f172a; /* slate-900 equivalent */
+}
+
+/* Custom fade-in and scroll behaviors */
+.chatbot-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.chatbot-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.chatbot-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 0px;
+}
+.chatbot-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* typing indicators animations */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-dots-1 {
+  animation: bounce 1.2s infinite;
+  animation-delay: 0s;
+}
+.animate-dots-2 {
+  animation: bounce 1.2s infinite;
+  animation-delay: 0.2s;
+}
+.animate-dots-3 {
+  animation: bounce 1.2s infinite;
+  animation-delay: 0.4s;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Lead Survey Chatbot",
+  "description": "An elegant human-centric interactive chatbot that collects company size, budget, and business challenges, submitting responses to a fully functional Express backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
